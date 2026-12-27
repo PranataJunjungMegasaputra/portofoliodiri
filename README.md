@@ -4,7 +4,7 @@ Repository ini merupakan versi pertama dari website portofolio pribadi saya yang
 
 ## Live Demo
 Website ini sudah di-deploy melalui GitHub Pages dan dapat diakses secara langsung di:  
-👉 **[Lihat Website Portofolio](https://github.io)**
+👉 **[Lihat Website Portofolio](https://pranatajunjungmegasaputra.github.io/portofoliodiri/)**
 
 ## Isi & Karya di Dalam Repository
 - **Profil & Curriculum Vitae:** Dokumen lengkap riwayat pendidikan dan pengalaman (`CV PRANATA JUNJUNG MEGASAPUTRA.pdf`).
